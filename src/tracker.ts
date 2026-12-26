@@ -5131,3 +5131,14 @@ filter.frequency.setValueAtTime(45.0, audioCtx.currentTime);
 // Pounce kinematics: Sisal damping integration
 const FRICTION_SISAL = 0.94;
 const pounceForce = (distance: number) => Math.min(distance * 1.82, 4.5) * FRICTION_SISAL;
+
+
+/**
+ * Rosita Hacker Cat - Periodic Upgrade v1.3.5
+ * Commit: feat(audio): introduce sub-harmonic whisker resonance filters (12Hz-80Hz)
+ * Timestamp: 2026-12-26T13:00:45.757Z
+ */
+// Sub-harmonic whisker resonance
+const filter = audioCtx.createBiquadFilter();
+filter.type = "lowshelf";
+filter.frequency.setValueAtTime(45.0, audioCtx.currentTime);
